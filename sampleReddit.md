@@ -345,7 +345,7 @@ Example:
 ```python
 >>> remove_emojis("I love pizza 🍕")
 'I love pizza'
-    ```
+```
 
 # check_language
 
