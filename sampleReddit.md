@@ -8,11 +8,11 @@ Create an instance for API access.
 
 Parameters:
 
-    - client_id (str): The client ID for API access.
-    - client_secret (str): The client secret for API access.
-    - password (str): The password for the Reddit account.
-    - user_agent (str): The user agent for API access.
-    - username (str): The username for the Reddit account.
+- client_id (str): The client ID for API access.
+- client_secret (str): The client secret for API access.
+- password (str): The password for the Reddit account.
+- user_agent (str): The user agent for API access.
+- username (str): The username for the Reddit account.
 
 Returns:
 
