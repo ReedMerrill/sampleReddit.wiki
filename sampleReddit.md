@@ -57,7 +57,11 @@ Parameters:
 Returns:
 - list: A flattened list of all comments on the submission.
 
-### `function` get_comment_author(api_instance, comment_id: str)
+# get_comment_author
+
+```python
+get_comment_author(api_instance, comment_id: str)
+```
 
 Get the author of a comment given its ID.
 
