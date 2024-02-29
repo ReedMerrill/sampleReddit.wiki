@@ -1,4 +1,4 @@
-### `function` setup_access
+# setup_access
 
 ```python
 setup_access(client_id: str, client_secret: str, password: str, user_agent: str, username:str)
@@ -24,7 +24,11 @@ Example:
 <praw.reddit.Reddit object at 0x7f8a4a7a6f10>
 ```
 
-### `function` get_posts_list(api_instance, subreddit_name: str, post_filter: str, time_period: str, n_posts: int)
+# get_posts_list
+
+```python
+get_posts_list(api_instance, subreddit_name: str, post_filter: str, time_period: str, n_posts: int)
+```
 
 Get a list of post IDs from a specified subreddit based on the given filter and time period.
 
@@ -38,7 +42,11 @@ Parameters:
 Returns:
 - list: A list of post IDs.
 
-### `function` get_post_comments_ids(api_instance, submission_id: str)
+# get_post_comments_ids
+
+```python
+get_post_comments_ids(api_instance, submission_id: str)
+```
 
 Takes a submission ID and returns a (flattened) list of all its comments.
 
@@ -60,7 +68,11 @@ Parameters:
 Returns:
 - The username of the author of the comment.
 
-### `function` sample_reddit(api_instance, seed_subreddits: list, post_filter: str, time_period: str, n_posts: int, log_file_path: str)
+# sample_reddit
+
+```python
+sample_reddit(api_instance, seed_subreddits: list, post_filter: str, time_period: str, n_posts: int, log_file_path: str)
+```
 
 Generate a snowball sample from a list of subreddits. From the subreddits, get a
 list `n_submissions` number of of posts from `time_period`. From each post, get a list of
@@ -100,7 +112,12 @@ Example:
 ['user1', 'user2']
 ```
 
-### `function` get_user_comments(api_instance, user_id: str, out_file_path: str, log_path: str, n_retries=3, limit=1000)
+# get_user_comments
+
+```python
+get_user_comments(api_instance, user_id: str, out_file_path: str, log_path: str, n_retries=3, limit=1000)
+```
+
 Takes a user ID and collects "limit" number (up to 1,000) of that
 user's most recent comments, with metadata. Filters "distinguished"
 comments, which are used to add a "MOD" decorator (used when engaging as a
@@ -126,7 +143,11 @@ Raises:
     IOError: If there is an error saving the comments to the file.
     APIError: If there is an error retrieving the comments from the API.
 
-### `function` get_comments(api_instance, input_path: str, output_path: str, log_path: str, comment_limit=1000)
+# get_comments
+
+```python
+get_comments(api_instance, input_path: str, output_path: str, log_path: str, comment_limit=1000)
+```
 
 Fetches comments from Reddit for a list of users and saves the comment metadata to a CSV file.
 Uses the `get_user_comments` function to retrieve the comments for each user.
@@ -157,7 +178,11 @@ Example:
 >>> get_comments(api_instance, 'input.csv', 'output.csv', 'log.txt', comment_limit=500)
 ```
 
-### `function` get_user_metadata(api_instance, user_id: str, out_file_path: str, log_path: str, n_retries=3,)
+# get_user_metadata
+
+```python
+get_user_metadata(api_instance, user_id: str, out_file_path: str, log_path: str, n_retries=3,)
+```
 
 Get user metadata from the Reddit API.
 
@@ -191,7 +216,12 @@ Example:
 >>> get_user_metadata(api, "example_user", "output.csv", "log.txt", n_retries=5)
 ```
 
-### `function` process_user_ids(id_list: str)
+# process_user_ids
+
+```python
+process_user_ids(id_list: str)
+```
+
 Process a list of user IDs and remove duplicates and unwanted values.
 
 Parameters:
@@ -207,7 +237,12 @@ Example:
 ['user1', 'user2', 'user3']
 ```
 
-### `function` log_to_file(path: str, message: str)
+# log_to_file
+
+```python
+log_to_file(path: str, message: str)
+```
+
 Write a message to a log file.
 
 Parameters:
@@ -226,7 +261,11 @@ Example:
 >>> log_to_file('log.txt', 'This is a log message.')
 ```
 
-### `function` estimate_time_remaining(task_index: int, total_tasks: int, start_time: float)
+# estimate_time_remaining
+
+```python
+estimate_time_remaining(task_index: int, total_tasks: int, start_time: float)
+```
 
 Estimates the remaining time for a given task based on the elapsed time, task index, and total number of tasks.
 
@@ -245,7 +284,11 @@ Example:
 1.8
 ```
 
-### `function` remove_urls(comment: str)
+# remove_urls
+
+```python
+remove_urls(comment: str)
+```
 
 Coerce to string and remove URLs.
 
@@ -266,7 +309,11 @@ Example:
 'Check out this website: '
 ```
 
-### `function` remove_emojis(comment: str)
+# remove_emojis
+
+```python
+remove_emojis(comment: str)
+```
 
 Remove emojis from a string.
 
@@ -283,7 +330,11 @@ Example:
 'I love pizza'
     ```
 
-### `function` check_language(comment: str)
+# check_language
+
+```python
+check_language(comment: str)
+```
 
 Check the language of a given comment.
 
