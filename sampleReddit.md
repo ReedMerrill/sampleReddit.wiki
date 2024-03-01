@@ -239,7 +239,7 @@ Example:
 process_user_ids(id_list: str)
 ```
 
-Process a list of user IDs and remove duplicates and unwanted values.
+Revome duplicates and "AutoModerator" from a list of user IDs.
 
 Parameters:
 
