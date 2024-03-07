@@ -15,9 +15,9 @@ Choose a place on your computer where you want to save the data that you collect
 
 # 2. Imports
 
-Here, we import the packages that python will be using throughout the rest of your script. `json` is a package that allows us to read and write JSON files, and `sampleReddit` is the package that we will use to interact with the Reddit API. Sample reddit is imported as `sr`, which makes it easier to reference in the rest of the script[^1].
+Here, we import the packages that python will be using throughout the rest of your script. `json` is a package that allows us to read and write JSON files, and `sampleReddit` is the package that we will use to interact with the Reddit API. Sample reddit is imported as `sr`, which makes it easier to reference in the rest of the script.
 
-[^1]: Note that in Python, to call a function from a package, you need to reference the package name and then the function name, separated by a period. For example, to call the `sample_reddit` function from the `sampleReddit` package, you would write `sr.sample_reddit()` because we have specified that `sr` is a reference to the sampleReddit package.
+Note that in Python, to call a function from a package, you need to reference the package name and then the function name, separated by a period. For example, to call the `sample_reddit` function from the `sampleReddit` package, you would write `sr.sample_reddit()` because we have specified that `sr` is a reference to the sampleReddit package.
 
 ```python
 import json
@@ -74,9 +74,9 @@ This function takes the arguments that were defined in step 5 and returns a samp
 2. A mapping of the posts that were sampled to the comments that were collected from them.
 3. A mapping of the comments that were collected to the users who made them.
 
-The users dataframe contains a list of users that were collected from the comments within its only column, which is called "user".[^2]
+The users dataframe contains a list of users that were collected from the comments within its only column, which is called "user".
 
-[^2]: Note that this list of users will contain duplicates and a user "AutoModerator". sampleReddit has a function called `process_user_ids` that will remove duplicates and the user "AutoModerator" from the list of users.
+Note that this list of users will contain duplicates and a user "AutoModerator". sampleReddit has a function called `process_user_ids` that will remove duplicates and the user "AutoModerator" from the list of users.
 
 ```python
 # sample the subreddits you specified in subreddits_list
