@@ -121,4 +121,8 @@ sr.get_comments(
 )
 ```
 
-Next, check out the [sampleReddit documentation]() to learn about utilities you can use to process the data you've collected. A strength of sampleReddit is that alongside the easy to use function I have outlined here, it also includes well documented lower level functions which you can use to create your own custom data collection implementations. This useful if you are interested in samples of other types of data or if you want to something other subreddits to seed your sample with.
+# Next Steps
+
+Check out the [sampleReddit User Manual](https://github.com/ReedMerrill/sampleReddit/wiki/User-Manual) to learn about utilities you can use to process the data you've collected. 
+
+A strength of sampleReddit is that alongside the easy to use functions I have outlined here, it also includes well documented lower level functions which you can use to create your own custom data collection implementations. This is useful if you are interested in samples of other types of data or if you want to use something other subreddits to seed your sample with.
