@@ -15,7 +15,7 @@ Choose a place on your computer where you want to save the data that you collect
 
 # 2. Imports
 
-Here, we import the packages that python will be using throughout the rest of your script. `json` is a package that allows us to read and write JSON files, and `sampleReddit` is the package that we will use to interact with the Reddit API. Sample reddit is imported as `sr`, which makes it easier to reference in the rest of the script.[^1]
+Here, we import the packages that python will be using throughout the rest of your script. `json` is a package that allows us to read and write JSON files, and `sampleReddit` is the package that we will use to interact with the Reddit API. Sample reddit is imported as `sr`, which makes it easier to reference in the rest of the script[^1].
 
 [^1]: Note that in Python, to call a function from a package, you need to reference the package name and then the function name, separated by a period. For example, to call the `sample_reddit` function from the `sampleReddit` package, you would write `sr.sample_reddit()` because we have specified that `sr` is a reference to the sampleReddit package.
 
