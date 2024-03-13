@@ -1,4 +1,4 @@
-This is a user manual. There is also a [data collection guide](https://github.com/ReedMerrill/sampleReddit/wiki/Data-Collection-Example).
+This sampleReddit's official documentation. There is also a [data collection guide](https://github.com/ReedMerrill/sampleReddit/wiki/Data-Collection-Example).
 
 # setup_access
 
