@@ -51,7 +51,7 @@ instance = sr.setup_access(
 )
 ```
 
-# 5. Set subreddit sample parameters
+# 5. Set sample parameters
 
 Here, we define a list of subreddits as initial places to seed or snowball sample from. We also specify how to filter posts within a subreddit, how far back to go, and the number of posts per subreddit to sample. The `subreddits_list` variable is a list of the names of the subreddits you want to sample. The `filter` variable specifies how to filter posts within a subreddit. It can be "top", "new", or "hot". The `time_period` variable specifies how far back to go. It can be "all", "day", "hour", "month", "week", or "year". The `n_posts` variable specifies the number of posts per subreddit to sample. Higher numbers significantly increase run time.
 
