@@ -6,7 +6,7 @@ There are a few things to do before you can start using this guide:
 
 1. Create a Reddit user account. You will need to use this account to set up your Reddit API credentials.
 2. Set up Reddit API credentials: Follow this [Reddit API credentials guide](https://github.com/reddit-archive/reddit/wiki/OAuth2-App-Types#script-app). After setting up your credentials, you will have a client_id, client_secret, and user_agent.
-3. Install Python 3 on your machine. [This guide](https://realpython.com/installing-python/) has instructions for MacOS, Windows, and Linux.
+3. Ensure you have Python 3 installed. [This guide](https://realpython.com/installing-python/) has instructions for MacOS, Windows, and Linux.
 4. Ensure the sampleReddit python package is installed. You can install it by running `pip install sampleReddit` in your terminal once you've installed Python.
 
 # 1. specify file paths for your project
